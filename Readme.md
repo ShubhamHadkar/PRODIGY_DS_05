@@ -76,12 +76,12 @@ python task5.py
 
 * Interactive filters (Weather, Hour, Day)
 * Clean horizontal dashboard layout
-
+ 
 ---
 
 ## 📷 Dashboard Preview
 
-*![Dashboard](Screenshot/PowerBi/Screenshot 2026-04-25 211356.png)*
+![Dashboard](Screenshot/PowerBi/Screenshot 2026-04-25 211356.png)
 
 ---
 
