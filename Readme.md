@@ -81,7 +81,7 @@ python task5.py
 
 ## 📷 Dashboard Preview
 
-*![Dashboard](image.png)*
+*![Dashboard](Screenshot/PowerBi/Screenshot 2026-04-25 211356.png)*
 
 ---
 
